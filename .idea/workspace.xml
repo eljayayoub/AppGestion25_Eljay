@@ -5,7 +5,29 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="7693eff1-0415-472e-a887-ef35722b16da" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/../README.md" beforeDir="false" />
+      <change afterPath="$PROJECT_DIR$/../.gitattributes" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../.mvn/wrapper/maven-wrapper.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../data/GestionRelationship.mv.db" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../data/GestionRelationship.trace.db" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../mvnw" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../mvnw.cmd" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../src/main/java/com/example/GestionRelationship/GestionRelationshipApplication.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../src/main/java/com/example/GestionRelationship/controller/ClientController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../src/main/java/com/example/GestionRelationship/controller/OrdersController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../src/main/java/com/example/GestionRelationship/entities/Client.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../src/main/java/com/example/GestionRelationship/entities/Orders.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../src/main/java/com/example/GestionRelationship/repos/ClientRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../src/main/java/com/example/GestionRelationship/repos/OrdersRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../src/main/java/com/example/GestionRelationship/service/ClientService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../src/main/java/com/example/GestionRelationship/service/OrdersService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../src/main/resources/application.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../src/main/resources/data.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../src/test/java/com/example/GestionRelationship/GestionRelationshipApplicationTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../src/test/java/com/example/GestionRelationship/entities/OrdersTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -32,7 +54,7 @@
     </option>
   </component>
   <component name="Git.Settings">
-    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="GitHubPullRequestSearchHistory">{
   &quot;lastFilter&quot;: {
@@ -69,6 +91,7 @@
     "RequestMappingsPanelWidth0": "75",
     "RequestMappingsPanelWidth1": "75",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
     "Spring Boot.AppGestion25Application.executor": "Run",
     "Spring Boot.AppGestion25EljayApplication.executor": "Run",
@@ -85,6 +108,7 @@
 }]]></component>
   <component name="RecentsManager">
     <key name="CreateClassDialog.RecentsKey">
+      <recent name="AppGestion25_Eljay.AppGestion25_Eljay" />
       <recent name="AppGestion25_Eljay.AppGestion25_Eljay.entity" />
     </key>
   </component>
@@ -123,7 +147,7 @@
       <option name="presentableId" value="Default" />
       <updated>1756569318031</updated>
       <workItem from="1756569319071" duration="1289000" />
-      <workItem from="1756570759239" duration="434000" />
+      <workItem from="1756570759239" duration="1025000" />
     </task>
     <servers />
   </component>
