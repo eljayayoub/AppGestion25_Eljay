@@ -1,0 +1,19 @@
+
+<!doctype html>
+<html xmlns:th="http://www.thymeleaf.org" th:replace="fragments/layout :: main">
+<main>
+  <h2 th:text="${formateur.id}!=null? 'Modifier Formateur' : 'Nouveau Formateur'">Form</h2>
+  <form th:action="@{/formateurs}" th:object="${formateur}" method="post">
+    <div class="mb-3">
+      <label class="form-label">Nom</label>
+      <input class="form-control" th:field="*{nom}" required/>
+    </div>
+    <div class="mb-3">
+      <label class="form-label">Spécialité</label>
+      <input class="form-control" th:field="*{specialite}" required/>
+    </div>
+    <button class="btn btn-primary">Enregistrer</button>
+    <a th:href="@{/formateurs}" class="btn btn-secondary ms-2">Annuler</a>
+  </form>
+</main>
+</html>

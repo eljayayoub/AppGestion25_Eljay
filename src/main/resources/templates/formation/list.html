@@ -1,0 +1,27 @@
+
+<!doctype html>
+<html xmlns:th="http://www.thymeleaf.org" th:replace="fragments/layout :: main">
+<main>
+  <div class="d-flex justify-content-between align-items-center mb-3">
+    <h2 class="h4">Formations</h2>
+    <a th:href="@{/formations/new}" class="btn btn-primary">Nouvelle</a>
+  </div>
+  <table class="table table-striped">
+    <thead><tr><th>#</th><th>Titre</th><th>Durée</th><th>Formateur</th><th></th></tr></thead>
+    <tbody>
+      <tr th:each="f : ${formations}">
+        <td th:text="${f.id}">1</td>
+        <td th:text="${f.titre}">Titre</td>
+        <td th:text="${f.duree}">0</td>
+        <td th:text="${f.formateur!=null? f.formateur.nom : '—'}">formateur</td>
+        <td class="text-end">
+          <a th:href="@{|/formations/${f.id}/edit|}" class="btn btn-sm btn-outline-primary">Modifier</a>
+          <form th:action="@{|/formations/${f.id}/delete|}" method="post" class="d-inline">
+            <button class="btn btn-sm btn-outline-danger" onclick="return confirm('Supprimer?')">Supprimer</button>
+          </form>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</main>
+</html>

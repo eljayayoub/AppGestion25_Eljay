@@ -1,0 +1,13 @@
+
+package com.example.appgestion25.repository;
+
+import com.example.appgestion25.entity.Etudiant;
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
+
+import java.util.List;
+
+@Repository
+public interface EtudiantRepository extends JpaRepository<Etudiant, Long> {
+    List<Etudiant> findByNomContainingIgnoreCase(String nom);
+}

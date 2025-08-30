@@ -1,0 +1,23 @@
+
+<!doctype html>
+<html xmlns:th="http://www.thymeleaf.org" lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title th:text="${title} ?: 'AppGestion25'">AppGestion25</title>
+  <link rel="stylesheet" th:href="@{/webjars/bootstrap/5.3.3/css/bootstrap.min.css}"/>
+</head>
+<body class="container py-4">
+  <header class="mb-4 d-flex justify-content-between align-items-center">
+    <h1 class="h4">AppGestion25</h1>
+    <nav>
+      <a th:href="@{/formations}" class="btn btn-link">Formations</a>
+      <a th:href="@{/formateurs}" class="btn btn-link">Formateurs</a>
+      <a th:href="@{/etudiants}" class="btn btn-link">Etudiants</a>
+      <span th:if="${#request.remoteUser!=null}" class="ms-3">Bonjour, <b th:text="${#request.remoteUser}">user</b> | <a th:href="@{/logout}">Déconnexion</a></span>
+      <a th:if="${#request.remoteUser==null}" th:href="@{/login}" class="ms-3">Connexion</a>
+    </nav>
+  </header>
+  <main th:insert="~{::main}"></main>
+  <script th:src="@{/webjars/bootstrap/5.3.3/js/bootstrap.bundle.min.js}"></script>
+</body>
+</html>
